@@ -15,7 +15,7 @@ minimum required fields for the objects are:
         applicationStatus (APPLIED, INVITED, REJECTED, HIRED)
 Not all of the fields have to be persisted. You may use ad hoc calculation, event sourcing, or whatever you see fit. These are the fields that must be returned by the API. You may add fields where necessary.
 
-##Use cases
+## Use cases
 
 - user has to be able to create a job offer and read a single and list all offers.
 - candidate has to be able to apply for an offer.
@@ -26,14 +26,14 @@ Not all of the fields have to be persisted. You may use ad hoc calculation, even
 
 (*) a log output will suffice as a notification here, but you should design it as if each status change triggers a completely different business case.
 
-##Technical requirements
+## Technical requirements
 
 use SpringBoot to build this service. The service must run standalone and must not require any third party software to be installed.
 the service must communicate Json over http (REST).
 return proper status codes for the most common problems.
 the data does not have to be stored permanently, it may be handled in-memory during runtime.
 
-##Things we are looking for
+## Things we are looking for
 
 - a description how to build and use the service
 - clean code

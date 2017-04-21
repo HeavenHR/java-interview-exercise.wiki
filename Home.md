@@ -1,4 +1,4 @@
-##Task
+## Task
 
 Build a service that handles a (very simple) recruiting process. The process requires two types of objects: job offers and applications from candidates.
 minimum required fields for the objects are:
